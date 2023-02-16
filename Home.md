@@ -7,3 +7,4 @@ General links:
 Advanced links:  
 
 - [How to version your software](https://semver.org/)  
+- [How to write `.md` files](https://www.markdownguide.org/basic-syntax/)  
