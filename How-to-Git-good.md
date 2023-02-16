@@ -1,3 +1,9 @@
+## cheat sheet  
+
+- `git fetch` to sync your version with [Github](https://github.com/Holandsoest/art-to-music)  
+- `git status` compares your version with [Github](https://github.com/Holandsoest/art-to-music)  
+- `git merge origin/develop` to merge `develop` back into your chosen branch.
+
 ## The general idea  
 
 Git is a tool to synchronistische code across multiple software developers.  
@@ -23,7 +29,7 @@ In case you want to make a new feature for example `feature-leds` wherein you wa
 ![image](https://user-images.githubusercontent.com/103452406/219388829-22309378-21f0-4290-9776-91664be018bd.png)
 5. `git fetch` in the terminal to update your version with the server.  
 
-### how often to commit  
+### How often to commit  
 
 Every time you want to made a change you need to `ctrl + s` to save your work,  
 and then write a clear short description like: `define led pin-numbers`.  
@@ -31,7 +37,13 @@ and then write a clear short description like: `define led pin-numbers`.
 Add the files to the "stage" and **then** press commit.  
 A message pops up if you want to sync with the server so also use that button to fetch.
 
-*Note: Commits dont cost anything so use them whenever you are happy with your progress. Whenever somebody hovers over code it is posible to see what commit it was apart of so that is super nice*  
+*Note: Commits don't cost anything so use them whenever you are happy with your progress. Whenever somebody hovers over code it is posible to see what commit it was apart of so that is super nice*  
 **Note: Do make sure that your code works, before you commit. Pollution in commits is very stressful**  
 
-### 
+### Prepare for merge
+
+1. `git fetch` to sync.
+2. `git merge origin/develop` to merge any missed changes from develop back into your branch.  
+3. Solve any merge conflicts  
+4. Quickly test your branch if it still works.  
+5. Create a [`pull request` on Github](https://github.com/Holandsoest/art-to-music/compare/develop...develop) `develop` <- `your-branch`  
