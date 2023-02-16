@@ -1,4 +1,4 @@
-## cheat sheet  
+## Cheat sheet  
 
 - `git fetch` to sync your version with [Github](https://github.com/Holandsoest/art-to-music)  
 - `git status` compares your version with [Github](https://github.com/Holandsoest/art-to-music)  
