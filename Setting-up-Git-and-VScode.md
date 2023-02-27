@@ -13,18 +13,17 @@
 ## Linking your VS code to your GitHub account  
 
 1. Open VS code  
-2. 
+2. f
 
 ## Config Git for the first time
 
 Enter the following commands in a terminal for both Linux and Windows  
 `git config --global user.name "My real name"`  
 `git config --global user.email "My_own_emailaddress@gmail.com"`  
+*Your teammembers will see this name so make it your own*  
+*If you have multiple computers than you can keep these the same or slightly different (whatever you want)*  
 
-### For Windows
-
-Enter the following commands in a terminal  
-
-### For Linux / MacOS
+### For Windows only
 
 Enter the following commands in a terminal  
+`git config --global core.autocrlf true` *It tells Git to remove / add **c**arage **r**eturn and **l**ine **f**eed, what is a feature of windows from back when typewriters where commonplace*  
