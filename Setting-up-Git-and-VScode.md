@@ -14,3 +14,17 @@
 
 1. Open VS code  
 2. 
+
+## Config Git for the first time
+
+Enter the following commands in a terminal for both Linux and Windows  
+`git config --global user.name "My real name"`  
+`git config --global user.email "My_own_emailaddress@gmail.com"`  
+
+### For Windows
+
+Enter the following commands in a terminal  
+
+### For Linux / MacOS
+
+Enter the following commands in a terminal  
