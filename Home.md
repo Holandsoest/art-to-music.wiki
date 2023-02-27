@@ -2,7 +2,7 @@ Welcome to the art-to-music wiki!
 
 Getting started:  
 
-- [Set up Git, Python and VS code]()  
+- [Set up Git, Python and VS code](https://github.com/Holandsoest/art-to-music/wiki/Setting-up-Git-and-VScode)  
 - [How to Git good](https://github.com/Holandsoest/art-to-music/wiki/How-to-Git-good)  
 
 Our links:  
