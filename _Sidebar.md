@@ -1,4 +1,4 @@
-## [Wiki Home](https://github.com/Holandsoest/art-to-music/wiki)
+# [Wiki Home](https://github.com/Holandsoest/art-to-music/wiki)
 
 ## Links  
 
