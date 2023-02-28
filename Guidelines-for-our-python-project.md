@@ -51,6 +51,6 @@ or learn about [modules](https://www.w3schools.com/python/python_modules.asp).
 
 ### `main.py` We try to keep this as clean and clear as possible  
 
-> `import filename_example` Import your program  *you can also `import` x `as short_name` and then call them like `short_name.bake_eggs_and_spam(name_of_the_cook = 'Jacob')`*
+> `import filename_example` Import your program  *you can also `import` x `as short_name` and then call them like `short_name.bake_eggs_and_spam(name_of_the_cook = 'Jacob')`*  
 > `if __name__ == "__main__":`  
 > `    filename_example.bake_eggs_and_spam(name_of_the_cook = 'Jacob')`  
