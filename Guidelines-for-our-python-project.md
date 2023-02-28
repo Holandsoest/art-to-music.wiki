@@ -7,6 +7,8 @@ To reiterate: The guidelines are not here to tell you right from wrong. It just 
 3. Follow the naming conventions for python *See this document.*  
 3. Do not trash the `main.py` *See this document.*  
 4. Adhere to [Semantic Versioning](https://semver.org/) or stay clear of adding version numbers everywhere  
+5. Spend time thinking about readability.
+6. Use comments and short scopes to keep your code clear. *Making a gigantic mess inside a small scope is infinitely better then documentation alltogether.*  
 
 ## Naming conventions
 
