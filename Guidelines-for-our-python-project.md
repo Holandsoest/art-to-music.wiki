@@ -8,7 +8,7 @@ To reiterate: The guidelines are not here to tell you right from wrong. It just 
 3. Do not trash the `main.py` *See this document.*  
 4. Adhere to [Semantic Versioning](https://semver.org/) or stay clear of adding version numbers everywhere  
 5. Spend time thinking about readability.
-6. Use comments and short scopes to keep your code clear. *Making a gigantic mess inside a small scope is infinitely better then documentation alltogether.*  
+6. Use comments and [short scopes](https://www.w3schools.com/python/python_scope.asp) to keep your code clear. *Making a gigantic mess inside a small scope is infinitely better then documentation alltogether.*  
 
 ## Naming conventions
 
@@ -16,7 +16,7 @@ Source: [Complete style guide](https://peps.python.org/pep-0008/#prescriptive-na
 Note: In python naming conventions are all over the place so just try to stick to this as is possible, but sometimes it will be impossible  
 
 If you don't know what they are you can click the linky  
-- [Classes]() Use PascalCase  
+- [Classes](https://www.w3schools.com/python/python_classes.asp) Use PascalCase  
 - [functions]() Use snake_case  
 - [variables]() Use snake_case  
 - [file names]() Use snake_case  
@@ -32,6 +32,7 @@ If you don't know what they are you can click the linky
 ## How to not trash the `main.py`  
 
 Source: https://stackoverflow.com/questions/2349991/how-do-i-import-other-python-files  
+or learn about [modules](https://www.w3schools.com/python/python_modules.asp).  
 
 ### Your program: `filename_example.py`  
 
@@ -50,6 +51,6 @@ Source: https://stackoverflow.com/questions/2349991/how-do-i-import-other-python
 
 ### `main.py` We try to keep this as clean and clear as possible  
 
-> `import filename_example` Import your program  *you can also `import` x ``*
+> `import filename_example` Import your program  *you can also `import` x `as short_name` and then call them like `short_name.bake_eggs_and_spam(name_of_the_cook = 'Jacob')`*
 > `if __name__ == "__main__":`  
 > `    filename_example.bake_eggs_and_spam(name_of_the_cook = 'Jacob')`  
