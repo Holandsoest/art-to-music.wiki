@@ -4,6 +4,7 @@ Getting started:
 
 - [Set up Git, Python and VS code](https://github.com/Holandsoest/art-to-music/wiki/Setting-up-Git-and-VScode)  
 - [How to Git good](https://github.com/Holandsoest/art-to-music/wiki/How-to-Git-good)  
+- [Our coding guidelines](https://github.com/Holandsoest/art-to-music/wiki/Guidelines-for-our-python-project)  
 
 Our links:  
 
