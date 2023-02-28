@@ -1,6 +1,6 @@
 # Coding guidelines  
 
-1. These are not rules they are **Guidelines** so if in a certain place it does not make sense to use them, then don't.  
+1. These are ***not rules*** they are **Guidelines** so if in a certain place it does not make sense to use them, then don't.  
 Example: You are using a library that uses PascalCase to define variables then try to keep your code understandable, but try to keep the `main.py` as clean as possible.  
 To reiterate: The guidelines are not here to tell you right from wrong. It just looks nice if everyone works in a similar style.  
 2. Use common sense.  
