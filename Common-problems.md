@@ -7,6 +7,9 @@
   
 [Source solution](https://superuser.com/questions/1372793/the-script-is-installed-in-directory-which-is-not-path)  
 
+
+## PowerShell `running scripts is disabled on this system` 
+
 ```
 .\.venv\Scripts\activate : File C:\Program Files\GitHub\art-to-music\.venv\Scripts\Activate.ps1  
 cannot be loaded because running scripts is disabled on this system. For more information,  
@@ -23,4 +26,5 @@ This is due to the Windows PowerShell execution policy being set to prevent untr
 - run the folowing `Set-ExecutionPolicy RemoteSigned`  
 
 ![image](https://user-images.githubusercontent.com/103452406/224710366-a6b333be-1667-4946-a41d-1cbb06556ebd.png)  
+[stackoverflow](https://stackoverflow.com/questions/4037939/powershell-says-execution-of-scripts-is-disabled-on-this-system)  
 ---
