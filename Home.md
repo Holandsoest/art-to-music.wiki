@@ -10,6 +10,7 @@ Getting started on Windows:
 Our links:  
 
 - Our README.md in the [`master`](https://github.com/Holandsoest/art-to-music/blob/master/README.md) or [`develop`](https://github.com/Holandsoest/art-to-music/blob/develop/README.md)  
+- [Common issues]()  
 
 External links:  
 
