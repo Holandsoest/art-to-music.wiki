@@ -6,3 +6,14 @@
 > `  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.`  
   
 [Source solution](https://superuser.com/questions/1372793/the-script-is-installed-in-directory-which-is-not-path)  
+
+```
+.\.venv\Scripts\activate : File C:\Program Files\GitHub\art-to-music\.venv\Scripts\Activate.ps1  
+cannot be loaded because running scripts is disabled on this system. For more information,  
+see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:1
++ .\.venv\Scripts\activate
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+```
