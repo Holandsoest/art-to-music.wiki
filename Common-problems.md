@@ -17,3 +17,10 @@ At line:1 char:1
     + CategoryInfo          : SecurityError: (:) [], PSSecurityException
     + FullyQualifiedErrorId : UnauthorizedAccess
 ```
+This is due to the Windows PowerShell execution policy being set to prevent untrusted scripts which can affect your Windows client environment. The default execution policy is “strict” on client operating systems like Windows 10 PC.  
+
+- Open powershell **as administrator**  
+- run the folowing `Set-ExecutionPolicy RemoteSigned`  
+
+![image](https://user-images.githubusercontent.com/103452406/224710366-a6b333be-1667-4946-a41d-1cbb06556ebd.png)  
+---
