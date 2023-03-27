@@ -30,4 +30,4 @@ This is due to the Windows PowerShell execution policy being set to prevent untr
 ---
 
 ## Uninstall all packets from pip  
-`pip uninstall -y (pip freeze)`  
+[`pip uninstall -y (pip freeze)`](https://stackoverflow.com/questions/11248073/how-do-i-remove-all-packages-installed-by-pip) in the Windows Powershell    
