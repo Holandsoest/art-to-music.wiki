@@ -47,3 +47,33 @@ A message pops up if you want to sync with the server so also use that button to
 3. Solve any merge conflicts  
 4. Quickly test your branch if it still works.  
 5. Create a [`pull request` on Github](https://github.com/Holandsoest/art-to-music/compare/develop...develop) `develop` <- `your-branch`  
+
+## Git housekeeping  
+
+### Local
+*Your personal responsibility to do the housekeeping*  
+![image](https://user-images.githubusercontent.com/103452406/230896161-e0b916db-689d-4a9b-8bbd-b73acbb9dacf.png)  
+Local branches look like this `your-branch-name` and have a cute tree-like/ git-like pictogram.  
+These branches are on your computer.  
+If you do not want to keep a branch you made/had you can delete it.  
+**Make sure to first upload it to GitHub if you would like to keep changes**  
+`git branch -d your-branch-name` to ask Git politely to remove a branch.  
+> `-d` Politely ask Git to remove the branch. Git might help you with if you messed something up and stop you from doing something stupid.  
+> `-D` Demand Git to remove the branch. It will not stop you. You might break things...  
+#### It don work?
+``` > git branch -d Git-housekeeping-test
+error: Cannot delete branch 'Git-housekeeping-test' checked out at 'C:/Program Files/GitHub/art-to-music'```  
+You cannot remove the branch that you are currently inside.  You can of course just enter another branch and that is solved.  
+
+
+### References to a remote branch
+*Your personal responsibility to do the housekeeping*  
+![image](https://user-images.githubusercontent.com/103452406/230894306-35b3debe-ccf5-45f5-88ee-7a19a65f5d98.png)  
+References to remote repositories look like this `origin/your-branch-name` and they have a cute cloud pictogram.  
+These are references to GitHub.  
+You can remove all broken references (those are references to branches that do not longer exists on GitHub) by typing the following command in your terminal.  
+`git remote prune origin`  
+
+If you want to do this every time you `git fetch` you can also do `git fetch -p --all`  
+> `-p`: Prune stale branches  
+> `--all`: Fetch all branches and not just the one i have selected at the moment.  
