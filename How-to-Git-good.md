@@ -63,7 +63,7 @@ If you do not want to keep a branch you made/had you can delete it.
 #### It don work?
 `> git branch -d Git-housekeeping-test` might return: `error: Cannot delete branch 'Git-housekeeping-test' checked out at 'C:/Program Files/GitHub/art-to-music'`  
 You cannot remove the branch that you are currently inside.  You can of course just enter another branch and that is solved.  
----
+  
 Report any other problems to me and i will add them --Koen  
 
 
