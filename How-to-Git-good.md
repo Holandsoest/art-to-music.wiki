@@ -78,3 +78,9 @@ You can remove all broken references (those are references to branches that do n
 If you want to do this every time you `git fetch` you can also do `git fetch -p --all`  
 > `-p`: Prune stale branches  
 > `--all`: Fetch all branches and not just the one i have selected at the moment.  
+
+### remote branches  
+*Ask me anytime to help you maintain the GitHub*  
+![image](https://user-images.githubusercontent.com/103452406/230904424-45e06fab-89a7-47e6-9c2a-6da767c99e97.png)  
+Remote branches are on our GitHub page in: [all branches -> Yours](https://github.com/Holandsoest/art-to-music/branches/yours)  
+You can click the trashcan to ***PERMINATNLY DELETE THE BRANCH***  
