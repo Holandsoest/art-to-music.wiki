@@ -84,3 +84,6 @@ If you want to do this every time you `git fetch` you can also do `git fetch -p 
 ![image](https://user-images.githubusercontent.com/103452406/230904424-45e06fab-89a7-47e6-9c2a-6da767c99e97.png)  
 Remote branches are on our GitHub page in: [all branches -> Yours](https://github.com/Holandsoest/art-to-music/branches/yours)  
 You can click the trashcan to ***PERMINATNLY DELETE THE BRANCH***  
+![image](https://user-images.githubusercontent.com/103452406/230904859-1e625b67-d793-4f2d-abaa-2abc319513a1.png)  
+It will still be able to revert for a few moments, but after that it is gone. FOREVER.  
+Nobody will not be able to `commit`, `push` & `sync` to it anymore.  
